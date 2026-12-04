@@ -2,7 +2,7 @@
 
 - WARP: success
 - Update step: success
-- published=0
+- published=1
 - backlog=0
 - history_loaded=0
 - history_left=0
@@ -11,4 +11,4 @@
 ## Problems
 
 - Round 21 FP1: data not available yet (DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`)
-- upgrades_found=0
+- upgrades_found=1
