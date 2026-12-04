@@ -1,1 +1,1 @@
-{"source":"Open-Meteo","fetched":"2026-12-04T12:47","sessions":{"FP2":{"rain_prob":0.0,"rain_mm":0.0,"temp":26.1,"wind":21.1},"FP3":{"rain_prob":0.0,"rain_mm":0.0,"temp":26.6,"wind":19.9},"Q":{"rain_prob":0.0,"rain_mm":0.0,"temp":24.1,"wind":12.8},"R":{"rain_prob":0.0,"rain_mm":0.0,"temp":25.6,"wind":11.6}}}
+{"source":"Open-Meteo","fetched":"2026-12-04T21:21","sessions":{"FP3":{"rain_prob":0.0,"rain_mm":0.0,"temp":26.6,"wind":19.8},"Q":{"rain_prob":0.0,"rain_mm":0.0,"temp":24.0,"wind":12.9},"R":{"rain_prob":0.0,"rain_mm":0.0,"temp":25.6,"wind":10.5}}}
