@@ -10,5 +10,5 @@
 
 ## Problems
 
-- Round 21 FP1: data not available yet (DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`)
+- F1 TV sign-in failed (F1AuthError: There was a problem with your password or email address. Please check your details and try again.). Check the F1_USERNAME / F1_PASSWORD secrets and the subscription.
 - upgrades_found=0
